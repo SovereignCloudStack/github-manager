@@ -209,6 +209,10 @@ members:
     login: dhoessl
   - name: Fabian Mutzbauer
     login: famuhuru
+  - name: Christian Silbermann
+    login: theSilverFisch
+  - name: Michelle Fuchs
+    login: MichelleFuchs
 
 # ==========================
 teams:
@@ -419,6 +423,13 @@ teams:
       - cwrau
       - tasches
       - marvinWolff
+  - slug: "pacifico"
+    description: "Pacifico Digital Explorations GmbH"
+    privacy: closed
+    maintainer:
+      - theSilverFisch
+    member:
+      - MichelleFuchs
 
 
 # ==========================
