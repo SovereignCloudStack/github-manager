@@ -180,6 +180,7 @@ members:
     login: rrmichel
   - name: Daniel Gerber
     login: gerbsen
+    role: admin
   - name: Friedrich Zahn
     login: toothstone
   - name: Jan Klare
@@ -397,6 +398,7 @@ teams:
       - jklare
       - jschoone
       - michaelbayr
+      - gerbsen
     member:
       []
   - slug: "ECO-DIGIT"
