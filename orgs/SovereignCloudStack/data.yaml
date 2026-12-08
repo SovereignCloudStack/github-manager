@@ -20,7 +20,6 @@ members:
     login: costelter
   - name: Felix Kronlage-Dammers
     login: fkr
-    role: admin
   - name: Ralf Heiringhoff
     login: frosty-geek
   - name: Marc Vorwerk
@@ -44,6 +43,7 @@ members:
     login: horazont
   - name: Janis Kemper
     login: janiskemper
+    role: admin
   - name: Jan Klippel
     login: jklippel
   - name: Jeff Chousterman
@@ -180,6 +180,7 @@ members:
     login: rrmichel
   - name: Daniel Gerber
     login: gerbsen
+    role: admin
   - name: Friedrich Zahn
     login: toothstone
   - name: Jan Klare
@@ -197,6 +198,18 @@ members:
     login: curx
   - name: Benedikt Haug
     login: benedikt-haug
+  - name: Johannes Meyer
+    login: meyerjom
+  - name: Chris Werner Rau
+    login: cwrau
+  - name: Sven Krings
+    login: tasches
+  - name: Marvin Wolff
+    login: marvinWolff
+  - name: Dominic Hößl
+    login: dhoessl
+  - name: Fabian Mutzbauer
+    login: famuhuru
 
 # ==========================
 teams:
@@ -239,11 +252,11 @@ teams:
     description: "Open Source Business Alliance – Bundesverband für digitale Souveränität e.V."
     privacy: closed
     maintainer:
-      - fkr
+      - selis-osba
     member:
       - MariusQuabeck
       - depressiveRobot
-      - selis-osba
+      - gerbsen
   - slug: "osism"
     description: "OSISM GmbH"
     privacy: closed
@@ -276,7 +289,7 @@ teams:
     privacy: closed
     maintainer:
       - jklippel
-      - scoopex
+      - famuhuru
     member:
       - harmathy
       - mauhau
@@ -291,16 +304,20 @@ teams:
     member:
       - fzakfeld
       - mojansch
-  - slug: "wavecon"
-    description: "Wavecon GmbH"
+  - slug: "noris"
+    description: "noris network AG"
     privacy: closed
     maintainer:
-      - jnull
+      []
     member:
+      - benedikt-haug
+      - meyerjom
+      - jnull
       - linwalth
       - cedegi
       - chschilling
       - matfechner
+      - dhoessl
   - slug: "dnation"
     description: "dNation"
     privacy: closed
@@ -325,19 +342,11 @@ teams:
       - garloff
     member:
       []
-  - slug: "noris"
-    description: "noris network AG"
-    privacy: closed
-    maintainer:
-      []
-    member:
-      - benedikt-haug
   - slug: "hardware-landscape"
     description: "The team which manages the scs system landscape or needs information about it"
     privacy: closed
     maintainer:
       - scoopex
-      - fkr
       - fzakfeld
       - rrmichel
     member:
@@ -367,7 +376,6 @@ teams:
       []
     member:
       - bitkeks
-      - fkr
       - matofeder
       - scoopex
   - slug: "rrze-fau"
@@ -381,12 +389,12 @@ teams:
     description: "Members of the project board"
     privacy: closed
     maintainer:
-      - fkr
       - garloff
       - janiskemper
       - jklare
       - jschoone
       - michaelbayr
+      - gerbsen
     member:
       []
   - slug: "ECO-DIGIT"
@@ -403,8 +411,16 @@ teams:
     maintainer:
       - mbuechse
     member:
-      - gerbsen
       - toothstone
+  - slug: "teutonet"
+    description: "teuto.net Netzdienste GmbH"
+    privacy: closed
+    maintainer:
+      []
+    member:
+      - cwrau
+      - tasches
+      - marvinWolff
 
 
 # ==========================
